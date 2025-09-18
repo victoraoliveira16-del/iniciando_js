@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INICIANDO JAVASCRIPT</title>
+</head>
+
+<body>
+    <script>
+        // TRABALHANDO COM VARIÁVEIS
+        let nome = prompt("Informe o seu nome:");
+        let alturaInformada = prompt(nome + ", informe a sua altura (Ex: 1.70):");
+        let pesoInformado = prompt(nome + ", informe o seu peso (Ex: 70.5):");
+
+
+        // TRABALHANDO COM FUNÇÕES
+        function pulaLinha() {
+            document.write("<br>");
+        }
+        function mostra(frase) {
+            document.write(frase);
+            pulaLinha();
+        }
+        function calculaImc(altura, peso) {
+            return peso / (altura * altura);
+        }
+        // CALCULANDO IMC
+        let imc = calculaImc(alturaInformada, pesoInformado);
+        mostra(nome + ", seu IMC é:" + Math.round(imc));
+
+    </script>
+</body>
+
+</html>
